@@ -1,0 +1,502 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="ru" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Трюфель — Гастрономия</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#77361b",
+                        "surface-container-highest": "#e8e1df",
+                        "on-surface-variant": "#504442",
+                        "secondary-container": "#fea27f",
+                        "surface-bright": "#fff8f6",
+                        "surface-dim": "#e0d8d7",
+                        "muted-border": "#DBC7B1",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f7efee",
+                        "on-tertiary-fixed": "#221a0f",
+                        "surface-variant": "#e8e1df",
+                        "cream-bg": "#F5E6D3",
+                        "deep-truffle": "#3E2723",
+                        "outline-variant": "#d3c3c0",
+                        "surface-tint": "#745853",
+                        "surface-container-low": "#faf2f0",
+                        "secondary-fixed": "#ffdbce",
+                        "inverse-primary": "#e3beb8",
+                        "secondary": "#924a2e",
+                        "on-background": "#1e1b1a",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "primary-container": "#3e2723",
+                        "tertiary-fixed": "#efe0cd",
+                        "on-primary-container": "#ae8d87",
+                        "tertiary-container": "#342c1f",
+                        "on-secondary-fixed": "#380d00",
+                        "inverse-surface": "#33302f",
+                        "primary-fixed": "#ffdad4",
+                        "on-surface": "#1e1b1a",
+                        "on-primary-fixed": "#2b1613",
+                        "on-primary-fixed-variant": "#5b403c",
+                        "on-tertiary-fixed-variant": "#4f4538",
+                        "rust-accent": "#BC6C4D",
+                        "primary": "#271310",
+                        "outline": "#827472",
+                        "tertiary-fixed-dim": "#d2c4b2",
+                        "secondary-fixed-dim": "#ffb59a",
+                        "tertiary": "#1e180c",
+                        "surface": "#fff8f6",
+                        "on-secondary-fixed-variant": "#743419",
+                        "primary-fixed-dim": "#e3beb8",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#9f9382",
+                        "paper-white": "#F9F4EE",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#eee6e5",
+                        "background": "#fff8f6",
+                        "surface-container": "#f4eceb",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "section-gap": "64px",
+                        "margin-mobile": "16px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "headline-xl": ["Playfair Display"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-sm": ["Plus Jakarta Sans"],
+                        "label-price": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "label-price": ["16px", {"lineHeight": "24px", "fontWeight": "700"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .globe-watermark {
+            background-image: url("data:image/svg+xml,%3Csvg width='400' height='400' viewBox='0 0 400 400' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='200' cy='200' r='190' stroke='%233E2723' stroke-width='1' stroke-opacity='0.1'/%3E%3Cpath d='M200 10V390' stroke='%233E2723' stroke-width='1' stroke-opacity='0.1'/%3E%3Cpath d='M10 200H390' stroke='%233E2723' stroke-width='1' stroke-opacity='0.1'/%3E%3Cellipse cx='200' cy='200' rx='100' ry='190' stroke='%233E2723' stroke-width='1' stroke-opacity='0.1'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: center;
+            pointer-events: none;
+        }
+        .menu-grid-line {
+            background-image: linear-gradient(to right, #DBC7B1 33%, rgba(255,255,255,0) 0%);
+            background-position: bottom;
+            background-size: 8px 1px;
+            background-repeat: repeat-x;
+        }
+    </style>
+</head>
+<body class="bg-cream-bg text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="bg-surface/95 docked full-width top-0 sticky z-50 shadow-sm transition-all duration-300">
+<div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<span class="font-headline-md text-headline-md tracking-tight text-deep-truffle">Трюфель</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-rust-accent font-bold border-b-2 border-rust-accent pb-1 font-label-lg text-label-lg" href="#menu">Menu</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-lg text-label-lg" href="#">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-lg text-label-lg" href="#">Contact</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-lg text-label-lg" href="#">Instagram</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden md:flex items-center gap-2 bg-deep-truffle text-on-primary px-6 py-2.5 rounded-lg font-label-lg transition-transform active:scale-95">
+                    Book via WhatsApp
+                </button>
+<span class="material-symbols-outlined text-deep-truffle cursor-pointer">calendar_today</span>
+</div>
+</div>
+</nav>
+<!-- Hero / Header -->
+<header class="relative pt-12 pb-24 overflow-hidden">
+<div class="absolute inset-0 globe-watermark opacity-40 scale-150 -translate-y-1/4"></div>
+<div class="max-w-container-max mx-auto px-gutter text-center relative z-10">
+<h1 class="font-headline-xl text-headline-xl text-deep-truffle mb-4">МЕНЮ</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto">Искусство завтрака и эстетика вкуса в самом сердце города. Каждое блюдо — это история, рассказанная через премиальные ингредиенты.</p>
+</div>
+</header>
+<!-- Seasonal Section (Bento Grid Style) -->
+<section class="max-w-container-max mx-auto px-gutter mb-section-gap transition-all duration-1000 opacity-100">
+<div class="flex items-center gap-4 mb-8">
+<h2 class="font-headline-lg text-headline-lg text-deep-truffle">ВКУСНЫЕ ПРЕДЛОЖЕНИЕ</h2>
+<div class="h-px flex-grow bg-muted-border/30"></div>
+<span class="font-label-lg text-rust-accent tracking-widest uppercase">Лето 2026</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Item 1 -->
+
+<!-- Item 2 -->
+
+</div>
+</section>
+<!-- Main Menu Layout (Asymmetric 2-Column) -->
+<main class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-x-20 gap-y-section-gap relative" id="menu">
+<div class="absolute inset-0 globe-watermark opacity-10 -z-10 bg-fixed"></div>
+<!-- Left Column: Breakfasts & Eggs -->
+<div class="space-y-section-gap">
+<!-- Каши -->
+<section class="transition-all duration-1000 opacity-100">
+<h2 class="font-headline-lg text-headline-lg text-deep-truffle border-b-2 border-deep-truffle/10 pb-2 mb-8 uppercase tracking-tight">Каши</h2>
+<div class="space-y-8">
+<div class="group">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-headline-sm text-headline-sm text-deep-truffle">Рисовая каша с карамелизованным бананом</h3>
+<span class="font-label-price text-label-price text-deep-truffle whitespace-nowrap ml-4">2 300</span>
+</div>
+<p class="font-body-sm text-on-surface-variant italic">миксом семян и ореховым пралине</p>
+<div class="w-full h-px menu-grid-line mt-4"></div>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-headline-sm text-headline-sm text-deep-truffle">Овсяная каша с манго и семенами чиа</h3>
+<span class="font-label-price text-label-price text-deep-truffle whitespace-nowrap ml-4">1 550</span>
+</div>
+<p class="font-body-sm text-on-surface-variant italic">сублимированной клубникой и кокосовым молоком</p>
+<div class="w-full h-px menu-grid-line mt-4"></div>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-headline-sm text-headline-sm text-deep-truffle">Птитим с сыром и креветками</h3>
+<span class="font-label-price text-label-price text-deep-truffle whitespace-nowrap ml-4">3 200</span>
+</div>
+<p class="font-body-sm text-on-surface-variant italic">миксом салата и яйцом пашот</p>
+</div>
+</div>
+</section>
+<!-- Блюда из яиц -->
+<section class="bg-paper-white/40 p-8 rounded-2xl border border-muted-border/20 shadow-sm relative overflow-hidden transition-all duration-1000 opacity-100">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl">egg_alt</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-deep-truffle mb-8 uppercase tracking-tight">Блюда из яиц</h2>
+<div class="grid grid-cols-1 gap-8">
+<div class="flex gap-4">
+<div class="flex-grow">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-headline-sm text-headline-sm text-deep-truffle">Глазунья по-деревенски</h3>
+<span class="font-label-price text-label-price text-deep-truffle">2 100</span>
+</div>
+<p class="font-body-sm text-on-surface-variant italic mb-4">с мортаделлой и ветчиной, подается на чугунной сковороде</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-grow">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-headline-sm text-headline-sm text-deep-truffle">Шакшука с брынзой</h3>
+<span class="font-label-price text-label-price text-deep-truffle">2 890</span>
+</div>
+<p class="font-body-sm text-on-surface-variant italic">миксом трав и хрустящим тартином</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-grow">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-headline-sm text-headline-sm text-deep-truffle">Авокадо тост с кремчизом</h3>
+<span class="font-label-price text-label-price text-deep-truffle">1 950</span>
+</div>
+<p class="font-body-sm text-on-surface-variant italic">на бородинском хлебе со спелыми томатами</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Break: Sandwich Image -->
+<div class="rounded-xl overflow-hidden shadow-lg transform rotate-1 hover:rotate-0 transition-transform duration-500">
+<img class="w-full h-80 object-cover" data-alt="Close-up of artisan gourmet sandwiches sliced in half, revealing layers of mortadella, creamy cheese, and fresh greens between perfectly toasted sourdough slices. The scene is presented on a minimalist ceramic plate with soft shadows. Warm sunlight filters through, creating a cozy and inviting mood. The color palette consists of golden crusts, rich greens, and creamy tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEBCPEwy9voLKCsytAPIYNDCqS2p1cHwSOUFS7lux4paz8zxkcZ0RzaTZS5xoB4GNc409QX29Gey3NLgo3VeuBXcw0mHu54p3Sn69z4bC31_wHdm_Mm3_2L8ZYQ6T93CXo9Sgxj5ihTVIW9lOOUG8nZMeD7vjd-kQYNgcuLoZXQSxahzA-K2GYYT0PuLiu7N-HPRSj8ydWWjhI6tyGB10tPhp2ZI7s9e8xj-hh-FL6mlLwmqf3i-icm6mge3mxFctvTczZUsUPPXZj">
+</div>
+</div>
+<!-- Right Column: Salads & Mains -->
+<div class="space-y-section-gap lg:pt-20">
+<!-- Салаты и закуски -->
+<section class="transition-all duration-1000 opacity-100">
+<h2 class="font-headline-lg text-headline-lg text-deep-truffle border-b-2 border-deep-truffle/10 pb-2 mb-8 uppercase tracking-tight">Салаты и закуски</h2>
+<div class="grid grid-cols-1 gap-10">
+<div class="flex gap-6 items-start group">
+<div class="w-24 h-24 rounded-full overflow-hidden flex-shrink-0 shadow-md group-hover:scale-110 transition-transform">
+<img class="w-full h-full object-cover" data-alt="A top-down view of a colorful salad with grilled chicken, mixed greens, and a light vinaigrette in a rustic bowl. The focus is sharp on the textures of the greens and grilled meat. The atmosphere is light and refreshing, perfect for a garden-themed cafe menu." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyr_0I0MBZJzEQsAPOlbHmgSZUTGMN4g-vtcVqvjWJLZ_M49lKtUdYQNpL0Wd51aglr6OJVrS8Sf6jSpJuEiOhTqGduHyGa0FHL-O_diUcAP7h63Y1ZWkyfUMCFbqrMxoPuuj4Q8cn9soyhqNqyfV0YRYVw7uBa1jfI7gBlewv89pY5zFXUS0ebsLDsecPfq0UxAqkMrcc8LzwI4tPTdE5F0o-IKCf-24UyE83R8YZFKSZgUzsbMRoadqffZHhz1jhKOTadFgdIOQd">
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-baseline mb-1">
+<h4 class="font-headline-sm text-headline-sm text-deep-truffle">Салат с цыпленком</h4>
+<span class="font-label-price text-label-price text-deep-truffle">3 190</span>
+</div>
+<p class="font-body-sm text-on-surface-variant italic">свежими овощами и французской заправкой</p>
+</div>
+</div>
+<div class="flex gap-6 items-start group">
+<div class="w-24 h-24 rounded-full overflow-hidden flex-shrink-0 shadow-md group-hover:scale-110 transition-transform">
+<img class="w-full h-full object-cover" data-alt="Delicate spring rolls filled with prawns and crisp vegetables, served with a smooth aioli dipping sauce in a small porcelain ramekin. Minimalist plating on a textured beige surface, reflecting gourmet elegance and artisanal presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQ402u0BoOyQJQqZgCFrGQZ3AoTqXkFbFgdKfsiE8zFgy1YdErQSU0D-ZLCmgQtlkBCfoJwS23yCKpkTA2PzitaHeOcnPmsRdmkTZG-cBu7VObX7Hy6rVUQm8exaJ5H6XSC6qH-nCJy1lKaO6gKTmbUH6NFTrtbixGEk0dT9bAKK3RIdKdG5XW6slIcR64Y594etknQI2UkwtgDuIaHi3Roy9-YShSpBVDqikX1l-dBLfPh1WjgS0tvf7oBRHP4HqE_WHXpTgKfSHB">
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-baseline mb-1">
+<h4 class="font-headline-sm text-headline-sm text-deep-truffle">Спринг-роллы с креветками</h4>
+<span class="font-label-price text-label-price text-deep-truffle">3 090</span>
+</div>
+<p class="font-body-sm text-on-surface-variant italic">и соусом айоли</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Сборные завтраки -->
+<section class="bg-deep-truffle text-on-primary p-10 rounded-2xl shadow-xl relative overflow-hidden transition-all duration-1000 opacity-100">
+<div class="absolute -bottom-10 -right-10 w-40 h-40 border border-on-primary/10 rounded-full"></div>
+<h2 class="font-headline-lg text-headline-lg mb-8 uppercase tracking-tight">Сборные завтраки</h2>
+<div class="space-y-8">
+<div class="group">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-headline-sm text-headline-sm text-white">Большой фирменный завтрак на двоих</h3>
+<span class="font-label-price text-label-price text-rust-accent ml-4">7 890</span>
+</div>
+<p class="font-body-sm text-white/60">Полный ассортимент наших лучших деликатесов</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-headline-sm text-headline-sm text-white">Турецкий завтрак</h3>
+<span class="font-label-price text-label-price text-rust-accent ml-4">3 600</span>
+</div>
+<p class="font-body-sm text-white/60">с цыпленком, томатами и симитом</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-headline-sm text-headline-sm text-white">Французский завтрак</h3>
+<span class="font-label-price text-label-price text-rust-accent ml-4">4 190</span>
+</div>
+<p class="font-body-sm text-white/60">с мортаделлой, маслом и круассаном</p>
+</div>
+</div>
+</section>
+<!-- Горячие блюда -->
+<section class="transition-all duration-1000 opacity-100">
+<h2 class="font-headline-lg text-headline-lg text-deep-truffle border-b-2 border-deep-truffle/10 pb-2 mb-8 uppercase tracking-tight">Горячие блюда</h2>
+<div class="grid grid-cols-1 gap-6">
+<div class="bg-paper-white p-6 rounded-xl flex justify-between items-center shadow-sm hover:translate-x-2 transition-transform">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-truffle">Говяжьи щечки с птитимом</h4>
+<p class="font-body-sm text-on-surface-variant">под нежным мясным соусом</p>
+</div>
+<span class="font-label-price text-label-price text-deep-truffle">4 100</span>
+</div>
+<div class="bg-paper-white p-6 rounded-xl flex justify-between items-center shadow-sm hover:translate-x-2 transition-transform">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-truffle">Mac'n'cheese</h4>
+<p class="font-body-sm text-on-surface-variant">классика с четырьмя видами сыра</p>
+</div>
+<span class="font-label-price text-label-price text-deep-truffle">2 150</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Drinks Section (Visual Grid) -->
+<section class="max-w-container-max mx-auto px-gutter py-section-gap transition-all duration-1000 opacity-100">
+<div class="text-center mb-16">
+<h2 class="font-headline-xl text-headline-xl text-deep-truffle mb-4">НАПИТКИ</h2>
+<div class="flex justify-center gap-6">
+<span class="font-label-lg text-rust-accent uppercase tracking-widest border-b border-rust-accent">Кофе</span>
+<span class="font-label-lg text-on-surface-variant uppercase tracking-widest">Чай</span>
+<span class="font-label-lg text-on-surface-variant uppercase tracking-widest">Лимонады</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Coffee Card -->
+<div class="bg-paper-white p-8 rounded-2xl shadow-sm space-y-6">
+<h3 class="font-headline-md text-headline-md text-deep-truffle border-b border-muted-border pb-2">КОФЕ</h3>
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<span class="font-body-md">Эспрессо</span>
+<span class="font-label-price">700</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md">Капучино</span>
+<span class="font-label-price">1 100</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md">Латте</span>
+<span class="font-label-price">1 200</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md">Флэт Уайт</span>
+<span class="font-label-price">1 200</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md text-rust-accent font-bold">Бамбл</span>
+<span class="font-label-price">1 800</span>
+</div>
+</div>
+<div class="rounded-lg overflow-hidden h-40">
+<img class="w-full h-full object-cover" data-alt="Close-up of an elegant porcelain cup of coffee with detailed latte art, featuring a delicate rosetta pattern. The steam rises gently in the soft morning light. The background is a warm, out-of-focus cafe interior with rich wood textures and cream-colored accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAENEHfB-8ENjYZFEne8HSiddc6_TlfMgvgeGaOIIEhuIW7ND6LuJ8FKf-Wx3r3OxNRXnL4R9nhb-jUTQyFg6WrRVYO4nZq3jdDGBUT2V8oqJoLp_Ddm3sIcfMW5MbcPVu6y-QpPOQWBYifJdPvqgaJMZRXvMddtk2hPXfrzr2YTNr9ovDySm138QPTzsY68QqdQ5VtSgAyv80TF_UzkCHMHgT4O2oSYQkoEqbtL7Ozdh6ZJCetKwAdDwBzyDO_HLwDtqdV2AdC8yW">
+</div>
+</div>
+<!-- Tea Card -->
+<div class="bg-paper-white p-8 rounded-2xl shadow-sm space-y-6">
+<h3 class="font-headline-md text-headline-md text-deep-truffle border-b border-muted-border pb-2">ЧАЙ</h3>
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<span class="font-body-md">Облепиховый</span>
+<span class="font-label-price">2 290</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md">Ташкентский</span>
+<span class="font-label-price">2 290</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md">Малина-Маракуйя</span>
+<span class="font-label-price">2 290</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md">Молочный Улун</span>
+<span class="font-label-price">1 490</span>
+</div>
+</div>
+<div class="rounded-lg overflow-hidden h-40">
+<img class="w-full h-full object-cover" data-alt="A clear glass teapot filled with vibrant orange sea buckthorn tea and fresh mint leaves, with steam swirling softly against a neutral earthy background. The tea has a rich, semi-opaque texture. The visual style is artisanal, warm, and inviting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEaCakHgw7z9JnI8JYrPIczK3oO_aMUrwrkd5QISwNv7ExukdBnThZnX0mVNfcuaXCXU08rJ7iD5qDXMVZ3T8YMHIYpfvzTIElC7ILEwIpFHVJT8MBlKRePifyvX9RTkChDzPncRj-_RperXxih632jtJI79arvnJwju978_14WbkpCz2wgjGT33Miv6UymNmLeCN3CKhKwX7ZxtAbA4TW8hDaQoRX2UNL4dtaLAuUmOHH3eFKk3D5Z19uoGhlyZ24nKGi96gqTDnP">
+</div>
+</div>
+<!-- Lemonades & Smoothies -->
+<div class="md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-paper-white p-8 rounded-2xl shadow-sm">
+<h3 class="font-headline-md text-headline-md text-deep-truffle border-b border-muted-border pb-4 mb-4">ЛИМОНАДЫ</h3>
+<div class="space-y-4">
+<div class="flex justify-between">
+<span class="font-body-md">Манго-Маракуйя</span>
+<span class="font-label-price">2 790</span>
+</div>
+<div class="flex justify-between">
+<span class="font-body-md">Голубика-Лайм</span>
+<span class="font-label-price">2 790</span>
+</div>
+<div class="flex justify-between">
+<span class="font-body-md">Киви-Яблоко</span>
+<span class="font-label-price">2 790</span>
+</div>
+</div>
+</div>
+<div class="bg-paper-white p-8 rounded-2xl shadow-sm">
+<h3 class="font-headline-md text-headline-md text-deep-truffle border-b border-muted-border pb-4 mb-4">СМУЗИ</h3>
+<div class="space-y-4">
+<div class="flex justify-between">
+<span class="font-body-md">Ягодно-Банановый</span>
+<span class="font-label-price">1 990</span>
+</div>
+<div class="flex justify-between">
+<span class="font-body-md">Тропический</span>
+<span class="font-label-price">1 790</span>
+</div>
+<div class="flex justify-between">
+<span class="font-body-md">Детокс</span>
+<span class="font-label-price">1 790</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-2 rounded-2xl overflow-hidden shadow-sm h-48">
+<img class="w-full h-full object-cover" data-alt="A vibrant row of assorted fresh beverages in tall, elegant glasses, including a bright green kiwi lemonade, a deep purple berry smoothie, and an orange citrus fresh. Each glass is garnished with fresh fruit. High-key lighting, bright and airy aesthetic, clean minimalist background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-Tz4dNaLeHl5pUKI8o4tCiYvPgQwe0AevGtrFtP5vkgg6U7PuzSXKTCcav2D3-n8xG2jCrFhePjxzmKYLxh7JmXYqAIEHmqG79rLHJ3P5nspnVCbw3Sl-Rb8eVqUTKmFSukxhUGDbM1bJ8H0Z6_qhrPUkZ5s6FyJyt9STj_tzy0lQ5UzlJMbL6JTUuY6XdQQtScaWBe2M50Gb1uYEqI8e0vNFKCLFEiWRVsS_MxIji-kcxBlMiAihRTJtVrVcTB1ucWEAX2RMpdnF">
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container full-width mt-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter py-section-gap max-w-container-max mx-auto text-center md:text-left">
+<div class="space-y-4">
+<span class="font-headline-sm text-headline-sm text-deep-truffle">Трюфель</span>
+<p class="font-body-sm text-on-surface-variant">Гастрономия и десерты для тех, кто ценит каждый момент жизни.</p>
+</div>
+<div class="space-y-2">
+<h4 class="font-label-lg text-label-lg text-deep-truffle uppercase tracking-widest mb-4">Адрес</h4>
+<p class="font-body-sm text-on-surface-variant">Гашека 5/1</p>
+<p class="font-body-sm text-on-surface-variant">Астана, Казахстан</p>
+</div>
+<div class="space-y-2">
+<h4 class="font-label-lg text-label-lg text-deep-truffle uppercase tracking-widest mb-4">Часы работы</h4>
+<p class="font-body-sm text-on-surface-variant">Ежедневно</p>
+<p class="font-body-sm text-on-surface-variant">8:00 - 23:00</p>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-lg text-label-lg text-deep-truffle uppercase tracking-widest mb-4">Контакты</h4>
+<div class="flex justify-center md:justify-start gap-4">
+<a class="text-on-surface-variant hover:text-rust-accent transition-colors" href="#">Instagram</a>
+<a class="text-on-surface-variant hover:text-rust-accent transition-colors" href="#">2GIS Link</a>
+</div>
+<button class="border border-rust-accent text-rust-accent px-6 py-2 rounded-lg hover:bg-rust-accent hover:text-white transition-colors w-full md:w-auto">
+                    Забронировать стол
+                </button>
+</div>
+</div>
+<div class="border-t border-muted-border/30 max-w-container-max mx-auto py-6 px-gutter text-center">
+<p class="font-body-sm text-on-surface-variant/60">© 2024 Гастрономия Трюфель. Все права защищены.</p>
+</div>
+</footer>
+<!-- FAB for quick action -->
+<button class="fixed bottom-8 right-8 bg-rust-accent text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-40 md:hidden">
+<span class="material-symbols-outlined">menu_book</span>
+</button>
+<script>
+        // Simple scroll reveal effect
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+
+        // Navigation active state logic based on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-surface/98', 'shadow-md', 'py-2');
+                nav.classList.remove('py-4', 'shadow-sm');
+            } else {
+                nav.classList.remove('bg-surface/98', 'shadow-md', 'py-2');
+                nav.classList.add('py-4', 'shadow-sm');
+            }
+        });
+    </script>
+
+
+</body></html>
